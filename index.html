@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211b20">
+  <title>Elunei — Crónicas de un mundo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="announcement"><span class="dot"></span> ELUNEI · SERVIDOR DE SUPERVIVENCIA Y ROLEPLAY <span class="announcement-right">BEDROCK / JAVA · MUNDO ABIERTO</span></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">花</span><span>ELUNEI<small>SURVIVAL · NACIONES · ROLEPLAY</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <a href="#mundo">Mundo</a><a href="#eventos">Eventos</a><a href="#justicia">Justicia</a>
+      <a href="#lore">Crónicas</a><a href="#comunidad">Comunidad</a><a href="#diario">Diario</a><a href="#legado">Legado</a>
+    </nav>
+    <button class="outline-btn" id="loginBtn">Ingresar</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-bg"></div><div class="hero-content">
+        <div class="eyebrow"><span></span> BIENVENIDO A ELUNEI</div>
+        <h1>TU HISTORIA<br>EMPIEZA <em>ACÁ.</em></h1>
+        <p>Explorá un mundo compartido, fundá tu nación, construí ciudades, comerciá y escribí tu propia historia junto a otros jugadores.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#mundo">Ver el mapa <b>↗</b></a><a class="text-btn" href="#lore">Entrar a la comunidad <span>→</span></a></div>
+        <div class="hero-stats"><div><strong>01</strong><span>MUNDO ACTUAL</span></div><i></i><div><strong>∞</strong><span>HISTORIAS POR ESCRIBIR</span></div><i></i><div><strong>03</strong><span>ERAS ANTERIORES</span></div></div>
+      </div>
+      <div class="hero-note">UN MUNDO EN CONSTRUCCIÓN<br><b>ELUNEI SMP</b></div>
+      <div class="petal p1">✿</div><div class="petal p2">✿</div><div class="petal p3">✦</div>
+    </section>
+
+    <section class="section world-section" id="mundo"><div class="section-banner banner-world"><span>EXPLORÁ EL TERRITORIO</span></div>
+      <div class="section-head"><div><div class="eyebrow">01 — CARTOGRAFÍA</div><h2>El mundo conocido</h2><p class="muted">Territorios, fronteras y naciones que dan forma a Elunei.</p></div><span class="section-index">ATLAS / 001</span></div>
+      <div class="world-layout">
+        <div class="map-placeholder"><div class="map-grid"></div><div class="map-compass">N<br>✥</div><div class="map-label label-a">VALLE DE LOS CEREZOS</div><div class="map-label label-b">TIERRAS DEL ESTE</div><div class="map-label label-c">MAR DE OTOÑO</div><div class="map-pin pin-a">✦<small>SAKURA</small></div><div class="map-pin pin-b">✦<small>EMBERFALL</small></div><div class="map-legend"><span><i class="pink"></i> Nación</span><span><i class="orange"></i> Territorio libre</span></div><div class="map-overlay">MAPA ILUSTRATIVO · REEMPLAZAR POR MAPA REAL</div></div>
+        <aside class="nation-panel"><div class="panel-title">NACIONES <span>02</span></div><article class="nation"><div class="nation-emblem pink-bg">桜</div><div><b>Reino de Sakura</b><small>Valle oriental · Monarquía</small><span class="nation-status">● ESTABLECIDA</span></div></article><article class="nation"><div class="nation-emblem orange-bg">火</div><div><b>Emberfall</b><small>Tierras del oeste · Confederación</small><span class="nation-status">● ESTABLECIDA</span></div></article><button class="subtle-btn" data-login>Proponer una nación <span>→</span></button></aside>
+      </div>
+    </section>
+
+    <section class="section events-section" id="eventos"><div class="section-banner banner-events"><span>LO QUE SE VIENE EN EL SERVIDOR</span></div>
+      <div class="section-head"><div><div class="eyebrow">02 — AGENDA REAL</div><h2>Próximos acontecimientos</h2><p class="muted">Encuentros, ceremonias y sucesos que mueven al mundo.</p></div><button class="outline-btn" data-login>Proponer evento +</button></div>
+      <div class="event-grid" id="eventsList">
+        <article class="event-card featured"><div class="event-date"><b>14</b><span>DIC</span></div><div class="event-info"><span class="tag pink-tag">CEREMONIA</span><h3>La primera asamblea</h3><p>Los representantes de las naciones se reúnen para establecer los primeros acuerdos.</p><small>20:00 HS · PLAZA CENTRAL</small></div><span class="event-arrow">↗</span></article>
+        <article class="event-card"><div class="event-date"><b>18</b><span>DIC</span></div><div class="event-info"><span class="tag orange-tag">COMPETENCIA</span><h3>Festival de otoño</h3><p>Una jornada de desafíos, comercio y celebración.</p><small>18:30 HS · POR CONFIRMAR</small></div><span class="event-arrow">↗</span></article>
+        <article class="event-card"><div class="event-date"><b>22</b><span>DIC</span></div><div class="event-info"><span class="tag neutral-tag">COMUNIDAD</span><h3>Mercado de las hojas</h3><p>Intercambios y puestos organizados por los jugadores.</p><small>21:00 HS · PLAZA CENTRAL</small></div><span class="event-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="section justice-section" id="justicia"><div class="section-banner banner-justice"><span>LEYES · JUICIOS · RECLAMOS</span></div>
+      <div class="section-head"><div><div class="eyebrow">03 — SISTEMA JUDICIAL</div><h2>La justicia del reino</h2><p class="muted">Casos abiertos, autoridades y representantes legales.</p></div><span class="section-index">TRIBUNAL / 001</span></div>
+      <div class="justice-grid">
+        <div class="justice-main"><div class="panel-title">JUICIOS ACTIVOS <span>02 ABIERTOS</span></div><article class="case"><div class="case-number">EXP. 001</div><div><h3>El conflicto de la frontera norte</h3><p>Disputa territorial entre dos habitantes. Se encuentra en etapa de presentación de pruebas.</p><div class="case-meta"><span>JUEZ: POR DESIGNAR</span><span class="case-open">● EN CURSO</span></div></div><span>↗</span></article><article class="case"><div class="case-number">EXP. 002</div><div><h3>Reclamación sobre propiedad</h3><p>Solicitud de revisión de una construcción dentro de territorio reclamado.</p><div class="case-meta"><span>JUEZ: POR DESIGNAR</span><span class="case-open">● EN CURSO</span></div></div><span>↗</span></article><button class="subtle-btn" data-login>Presentar una denuncia <span>→</span></button></div>
+        <aside class="officials"><div class="panel-title">AUTORIDADES</div><div class="official-row"><div class="avatar-placeholder">⚖</div><div><b>Jueces</b><small>Responsables de los fallos</small></div><strong>—</strong></div><div class="official-row"><div class="avatar-placeholder">✒</div><div><b>Fiscalía</b><small>Representación de las denuncias</small></div><strong>—</strong></div><div class="official-row"><div class="avatar-placeholder">§</div><div><b>Abogados</b><small>Defensa de los jugadores</small></div><strong>—</strong></div><div class="official-row"><div class="avatar-placeholder">📜</div><div><b>Escribanía</b><small>Registro de expedientes</small></div><strong>—</strong></div></aside>
+      </div>
+    </section>
+
+    <section class="lore-section" id="lore"><div class="section-banner banner-lore"><span>HISTORIA DEL UNIVERSO ELUNEI</span></div><div class="lore-inner"><div class="eyebrow">04 — ARCHIVO HISTÓRICO</div><h2>Antes de Elunei,<br><em>hubo otros mundos.</em></h2><p>Los reinos cambian. Los nombres permanecen. Cada era dejó marcas en quienes la habitaron y fragmentos de una historia que todavía no terminó.</p><div class="era-grid"><article><span>ERA I</span><b>ARSOLEI</b><small>El origen de las marcas divinas.</small><a href="#lore">Leer crónica ↗</a></article><article><span>ERA II</span><b>HERGEZIA</b><small>Un mundo de pactos y destinos.</small><a href="#lore">Leer crónica ↗</a></article><article><span>ERA III</span><b>ZENDEKIA</b><small>El legado de una era perdida.</small><a href="#lore">Leer crónica ↗</a></article><article class="current-era"><span>ERA IV · ACTUAL</span><b>ELUNEI</b><small>Una nueva historia comienza.</small><a href="#lore">Leer crónica ↗</a></article></div></div></section>
+
+    <section class="section community-section" id="comunidad"><div class="section-banner banner-community"><span>EL PUNTO DE ENCUENTRO DE LOS JUGADORES</span></div>
+      <div class="section-head"><div><div class="eyebrow">05 — PLAZA PÚBLICA</div><h2>La comunidad habla</h2><p class="muted">Un tablón abierto para debatir, compartir rumores y dejar propuestas.</p></div><button class="primary-btn" data-login>Crear publicación +</button></div>
+      <div class="community-layout"><div class="thread-list" id="forumList">
+        <article class="thread"><div class="thread-votes">▲<b>18</b>▼</div><div><span class="thread-board">/naciones/ · sakura_01 · hace 12 min</span><h3>¿Deberíamos crear un consejo de representantes?</h3><p>Estaría bueno que cada nación pueda mandar a alguien a las reuniones...</p><div class="thread-foot"><span>◌ 24 respuestas</span><span>PROPUESTA</span></div></div><span class="thread-count">24</span></article>
+        <article class="thread"><div class="thread-votes">▲<b>9</b>▼</div><div><span class="thread-board">/general/ · enderfox · hace 1 h</span><h3>Busco gente para construir el puerto</h3><p>Necesitamos constructores y recolectores. Dejo las coordenadas en el juego.</p><div class="thread-foot"><span>◌ 8 respuestas</span><span>RECLUTAMIENTO</span></div></div><span class="thread-count">8</span></article>
+        <article class="thread"><div class="thread-votes">▲<b>6</b>▼</div><div><span class="thread-board">/lore/ · archivo_03 · hace 3 h</span><h3>Una teoría sobre las ruinas del bosque</h3><p>Encontré símbolos que parecen repetirse en relatos de la era anterior.</p><div class="thread-foot"><span>◌ 11 respuestas</span><span>TEORÍA</span></div></div><span class="thread-count">11</span></article>
+      </div><aside class="board-menu"><b>TABLONES</b><a href="#comunidad">/general/ <span>Conversación libre</span></a><a href="#comunidad">/naciones/ <span>Política y territorios</span></a><a href="#comunidad">/lore/ <span>Historias y teorías</span></a><a href="#comunidad">/mercado/ <span>Comercio y oficios</span></a><a href="#comunidad">/propuestas/ <span>Ideas para el servidor</span></a><div class="board-warning">Las publicaciones deben respetar las reglas de convivencia. El equipo de moderación puede retirar contenido.</div></aside></div>
+    </section>
+
+    <section class="section diary-section" id="diario"><div class="section-banner banner-diary"><span>NOTICIAS DESDE EL MUNDO</span></div><div class="section-head"><div><div class="eyebrow">06 — PRENSA DE ELUNEI</div><h2>El diario del reino</h2><p class="muted">Lo que ocurrió, lo que ocurre y lo que merece ser recordado.</p></div><button class="outline-btn" data-login>Enviar noticia +</button></div><div class="news-grid" id="newsList"><article class="news-card news-large"><div class="news-art art-one"><span>✿</span><small>EDICIÓN Nº 001</small></div><div class="news-copy"><span class="tag pink-tag">ACTUALIDAD</span><h3>Se anuncian los primeros asentamientos</h3><p>Las primeras comunidades comienzan a delimitar sus territorios y organizar sus estructuras políticas.</p><small>09 DICIEMBRE 2026 · REDACCIÓN</small></div></article><article class="news-card"><div class="news-art art-two"><span>✦</span></div><div class="news-copy"><span class="tag orange-tag">HISTORIA</span><h3>Los ecos de las eras pasadas</h3><p>Un repaso por los mundos que precedieron a Elunei.</p><small>ARCHIVO HISTÓRICO</small></div></article><article class="news-card"><div class="news-art art-three"><span>葉</span></div><div class="news-copy"><span class="tag neutral-tag">COMUNIDAD</span><h3>Se abre la plaza pública</h3><p>El nuevo espacio para ideas y conversaciones ya está disponible.</p><small>COMUNIDAD</small></div></article></div></section>
+
+    <section class="section legacy-section" id="legado"><div class="section-banner banner-legacy"><span>QUIÉNES HACEN POSIBLE ELUNEI</span></div><div class="section-head"><div><div class="eyebrow">07 — QUIÉNES LO HICIERON POSIBLE</div><h2>El consejo y su legado</h2><p class="muted">Administración, operadores y habitantes que dejaron su aporte.</p></div><span class="section-index">CRÉDITOS / STAFF</span></div><div class="staff-grid" id="staffList"><article class="staff-card"><div class="skin-frame"><img src="https://mc-heads.net/body/Notch/left" alt="Skin de ejemplo de Notch"></div><div><span class="staff-role">FUNDADOR</span><h3>Notch</h3><small>Dirección y creación</small></div></article><article class="staff-card"><div class="skin-frame"><img src="https://mc-heads.net/body/Steve/left" alt="Skin de ejemplo de Steve"></div><div><span class="staff-role operator">OPERADOR</span><h3>Steve</h3><small>Gestión del mundo</small></div></article><article class="staff-card"><div class="skin-frame"><img src="https://mc-heads.net/body/Alex/left" alt="Skin de ejemplo de Alex"></div><div><span class="staff-role contributor">COLABORADOR</span><h3>Alex</h3><small>Construcción y eventos</small></div></article><article class="staff-card add-staff"><div class="add-symbol">＋</div><div><span class="staff-role">PRÓXIMAMENTE</span><h3>Tu aporte</h3><small>Las contribuciones también hacen historia.</small></div></article></div></section>
+  </main>
+
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">花</span><span>ELUNEI<small>SURVIVAL · NACIONES · ROLEPLAY</small></span></a><p>Las páginas de una historia que todavía se está escribiendo.</p><span>© 2026 ELUNEI · PORTAL DE LA COMUNIDAD</span></footer>
+
+  <div class="modal-backdrop" id="modal"><div class="modal"><button class="modal-close" id="closeModal">×</button><div class="eyebrow">CUENTA DE ELUNEI</div><h2>Participá del mundo.</h2><p class="muted">Ingresá tu correo y te enviaremos un enlace seguro para iniciar sesión.</p><form id="loginForm"><input type="email" id="email" placeholder="tu correo electrónico" required><button class="primary-btn" type="submit">Enviar enlace de acceso →</button></form><p class="form-message" id="formMessage"></p></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
